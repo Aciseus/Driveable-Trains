@@ -1,4 +1,4 @@
-# Driveable Trains 1.0.1
+# Driveable Trains 1.0.0
 
 By **Aciseus**
 
@@ -58,10 +58,7 @@ for trains.
 
 ## Changes
 
-- **1.0.1**: Trains are found with VISE too; in 1.0.0 nothing happened there. Keys also work if the mod loader does not
-  pass them on. T works a little further from the train, and when it finds none, the log (and near a train the screen)
-  says why. The source is all the mod's own now: `src/game.h` takes the place of the ViceHook SDK.
-- **1.0.0**: First version.
+- **1.0.0**: Initial Release.
 
 ## Build
 
